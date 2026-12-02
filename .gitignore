@@ -1,0 +1,19 @@
+# 依赖与构建产物
+node_modules/
+dist/
+.wrangler/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 环境变量（示例保留）
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# 日志与系统文件
+*.log
+.DS_Store
+.idea/

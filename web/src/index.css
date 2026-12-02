@@ -1,0 +1,349 @@
+:root {
+  color-scheme: light;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Microsoft YaHei', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f6f8;
+  color: #1f2329;
+}
+
+.page {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.header h1 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.badges {
+  display: flex;
+  gap: 8px;
+}
+
+.badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.badge.ok {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.badge.bad {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.error {
+  background: #ffebee;
+  color: #c62828;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 13px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 16px;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #e5e6eb;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.panel h2 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 16px 0 12px;
+}
+
+.panel h2:first-child {
+  margin-top: 0;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: #4e5969;
+}
+
+.form select,
+.form input {
+  padding: 8px 10px;
+  border: 1px solid #d9dbe0;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #3370ff;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #a8b7e6;
+  cursor: not-allowed;
+}
+
+button.link {
+  background: none;
+  color: #c62828;
+  padding: 0;
+  font-size: 12px;
+}
+
+.env-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.env-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid #e5e6eb;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.env-list li.active {
+  border-color: #3370ff;
+  background: #f0f5ff;
+}
+
+.env-title {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.env-meta {
+  font-size: 12px;
+  color: #86909c;
+  margin-left: auto;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.metrics {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.metric {
+  padding: 6px 12px;
+  background: #f2f3f5;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.metric b {
+  color: #3370ff;
+}
+
+.metric.done b {
+  color: #c62828;
+}
+
+.state {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.state td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #f2f3f5;
+  font-size: 12px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.state td.k {
+  color: #86909c;
+  width: 180px;
+  word-break: break-all;
+}
+
+.state td.v {
+  color: #1f2329;
+  word-break: break-all;
+}
+
+.muted {
+  color: #86909c;
+  font-size: 13px;
+}
+
+/* 登录页 */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  background: #fff;
+  border: 1px solid #e5e6eb;
+  border-radius: 16px;
+  padding: 32px;
+  width: 340px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.login-card h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.login-card .muted {
+  margin: 0 0 8px;
+}
+
+.login-card label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: #4e5969;
+}
+
+.login-card input {
+  padding: 10px 12px;
+  border: 1px solid #d9dbe0;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.hint {
+  color: #86909c;
+  font-size: 12px;
+  margin: 0;
+}
+
+button.ghost {
+  background: #fff;
+  color: #3370ff;
+  border: 1px solid #d9dbe0;
+}
+
+button.danger {
+  background: #e24b4a;
+}
+
+/* 空间列表 */
+.space-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.space-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #e5e6eb;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.space-list li:hover {
+  border-color: #3370ff;
+}
+
+.space-name {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.space-meta {
+  font-size: 12px;
+  color: #86909c;
+  margin-top: 2px;
+}
+
+/* 实验室页 */
+.lab-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.lab-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.lab-title h1 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.scene {
+  height: 62vh;
+  min-height: 420px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e5e6eb;
+  background: #f2f4f7;
+}
+
+.scene canvas {
+  display: block;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}

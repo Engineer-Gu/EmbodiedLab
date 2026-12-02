@@ -1,0 +1,12 @@
+# Web 框架
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+pydantic>=2.7,<3
+
+# 数值与仿真
+# 注意：numpy 需固定 1.x（robosuite 1.5 的依赖链约束 <2，且 1.26 在 Python 3.13 下走源码编译）
+numpy>=1.26,<2
+robosuite>=1.5,<2
+# mujoco 必须 pin 在 3.3.x：新版（3.8+）严格校验会导致 robosuite 模型加载失败
+mujoco>=3.3,<3.4
+
